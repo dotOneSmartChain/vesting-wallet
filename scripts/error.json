@@ -1,0 +1,114 @@
+{
+    "abi": [
+        {
+            "name": "FounderNotFound",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_passedFounder",
+                    "type": "address"
+                }
+            ]
+        },
+        {
+            "name": "FounderNotExist",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_passedFounder",
+                    "type": "address"
+                }
+            ]
+        },
+        {
+            "name": "NewPercentExceedsScale",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_percentageScale",
+                    "type": "uint16"
+                },
+                {
+                    "name": "_passedPercent",
+                    "type": "uint16"
+                },
+                {
+                    "name": "_newSumPercent",
+                    "type": "uint16"
+                }
+            ]
+        },
+        {
+            "name": "WalletIsInUpdateMode",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_mode",
+                    "type": "uint256"
+                }
+            ]
+        },
+        {
+            "name": "WalletIsInActiveMode",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_mode",
+                    "type": "uint256"
+                }
+            ]
+        },
+        {
+            "name": "PercentSumUnbounded",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_sum",
+                    "type": "uint16"
+                },
+                {
+                    "name": "_bound",
+                    "type": "uint16"
+                },
+                {
+                    "name": "_percents",
+                    "type": "uint16[]"
+                }
+            ]
+        },
+        {
+            "name": "OnlyValidSupplier",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_valifSupplier",
+                    "type": "address"
+                },
+                {
+                    "name": "_msgSender",
+                    "type": "address"
+                }
+            ]
+        },
+        {
+            "name": "ZeroAddressNotAllowed",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_passedSupplier",
+                    "type": "address"
+                }
+            ]
+        },
+        {
+            "name": "FounderDuplicate",
+            "type": "error",
+            "inputs": [
+                {
+                    "name": "_duplicatedFounder",
+                    "type": "address"
+                }
+            ]
+        }
+    ]
+}
